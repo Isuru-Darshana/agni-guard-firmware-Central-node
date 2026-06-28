@@ -1,0 +1,12 @@
+build/
+sdkconfig
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.o
+*.elf
+*.bin
+*.map
+sdkconfig.old

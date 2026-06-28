@@ -1,0 +1,37 @@
+idf_component_register(
+    SRCS
+        "central_node.c"
+        "tasks/lora_rx_task.c"
+        "tasks/lora_tx_task.c"
+        "tasks/processing_task.c"
+        "tasks/wifi_upload_task.c"
+        "algorithm/sensor_fusion.c"
+        "algorithm/risk_score.c"
+        "algorithm/fire_stage.c"
+        "algorithm/rate_of_change.c"
+        "protocol/packet_parser.c"
+        "protocol/ack_builder.c"
+        "node_manager/node_manager.c"
+        "upload/google_sheets.c"
+        "upload/json_builder.c"
+    INCLUDE_DIRS
+        "."
+        "tasks"
+        "algorithm"
+        "protocol"
+        "node_manager"
+        "upload"
+    REQUIRES
+        sx1278
+        nvs_config
+        anemometer
+        nvs_flash
+        driver
+        esp_wifi
+        esp_http_client
+        esp_event
+        esp_netif
+        freertos
+        log
+        esp_timer
+)
